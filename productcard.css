@@ -1,0 +1,60 @@
+.card{
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color:rgb(230, 232, 232);
+        width: 260px;
+        border-radius: 29px;
+
+        position: relative;
+      }
+
+      .badge{
+        position: absolute;
+        top: 30px;
+        left: 0px;
+        background: orangered;
+        color: white;
+        padding: 5px 10px;
+        border-top-right-radius: 5px;
+        border-bottom-right-radius: 5px;
+        font-size: 14px;
+        
+      }
+       
+      .headphone{
+        height: 250px;
+        width: 250px;
+        border-radius: 29px;
+      }
+
+      .about-product{
+        text-align: center;          
+      }
+
+      .product-name{       
+        font-size: 22px;
+        line-height: 0.29; 
+      }
+
+      .price{
+        color: rgb(7, 150, 7);
+      }
+
+      .add-to-cart{
+        padding: 13px;
+        padding-left: 90px;
+        padding-right: 90px;
+        background-color: rgb(0, 56, 238);
+        color: white;
+        border: none;
+        cursor: pointer;
+        border-radius: 12px;
+        font-weight: bold;
+      }
+
+      .add-to-cart:hover{
+        opacity: 0.25;
+      }
